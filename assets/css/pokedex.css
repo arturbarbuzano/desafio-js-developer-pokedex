@@ -127,6 +127,12 @@
     height: 70px;
 }
 
+.pokemon-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
 .pagination {
     display: flex;
     flex-direction: row;
